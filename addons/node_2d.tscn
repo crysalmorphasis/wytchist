@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://8xax7eihu8wg"]
+
+[ext_resource type="Texture2D" uid="uid://batledsdrdgpi" path="res://assets/pax.png" id="1_pv1x7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yb8bo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_pv1x7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yb8bo"]
+radius = 33.01515
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xxljj"]
+radius = 23.0
+height = 62.0
+
+[sub_resource type="Theme" id="Theme_pv1x7"]
+LineEdit/colors/caret_color = Color(0.95, 0.95, 0.95, 1)
+LineEdit/fonts/font = null
+
+[node name="Node2D" type="Node2D" unique_id=443543323]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=354298029]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=47967321]
+position = Vector2(0.9999924, -66)
+scale = Vector2(0.10283336, 0.104405314)
+sprite_frames = SubResource("SpriteFrames_yb8bo")
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1669422773]
+offset = Vector2(0, -60)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1443597020]
+position = Vector2(1, -95)
+shape = SubResource("CircleShape2D_yb8bo")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1238742001]
+position = Vector2(1, -33)
+shape = SubResource("CapsuleShape2D_xxljj")
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=785601336]
+offset_left = -284.0
+offset_top = -349.0
+offset_right = 286.0
+offset_bottom = -287.0
+theme = SubResource("Theme_pv1x7")
+placeholder_text = "Type your Hand here..."
+keep_editing_on_text_submit = true
+backspace_deletes_composite_character_enabled = true
