@@ -1,6 +1,11 @@
 [gd_scene format=3 uid="uid://8xax7eihu8wg"]
 
+[ext_resource type="Script" uid="uid://dkiasl5qahu66" path="res://addons/character_body_2d.gd" id="1_7omgo"]
 [ext_resource type="Texture2D" uid="uid://batledsdrdgpi" path="res://assets/pax.png" id="1_pv1x7"]
+[ext_resource type="Texture2D" uid="uid://c0qygdn8qmcvh" path="res://assets/textbox.png" id="2_4vm5p"]
+[ext_resource type="FontFile" uid="uid://bvyo0thwimen2" path="res://assets/Yuyu-Regular.ttf" id="2_ytgwx"]
+[ext_resource type="Script" uid="uid://0vgt4fotu6kj" path="res://addons/line_edit.gd" id="4_1tli5"]
+[ext_resource type="Texture2D" uid="uid://n5712edgyd7q" path="res://misterpillo.png" id="6_1tli5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yb8bo"]
 animations = [{
@@ -20,36 +25,94 @@ radius = 33.01515
 radius = 23.0
 height = 62.0
 
-[sub_resource type="Theme" id="Theme_pv1x7"]
-LineEdit/colors/caret_color = Color(0.95, 0.95, 0.95, 1)
-LineEdit/fonts/font = null
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yb8bo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j82q8"]
+
+[sub_resource type="Theme" id="Theme_qvcbx"]
+LineEdit/colors/caret_color = Color(0.3062014, 0.15756881, 0.05324474, 1)
+LineEdit/colors/font_color = Color(0.37890428, 0.16921812, 0.05290138, 1)
+LineEdit/colors/font_placeholder_color = Color(0.30248448, 0.14555481, 0.063710995, 0.6)
+LineEdit/colors/font_uneditable_color = Color(0.875, 0.875, 0.875, 0.5)
+LineEdit/colors/selection_color = Color(0.5, 0.5, 0.5, 1)
+LineEdit/font_sizes/font_size = 24
+LineEdit/fonts/font = ExtResource("2_ytgwx")
+LineEdit/styles/focus = SubResource("StyleBoxEmpty_yb8bo")
+LineEdit/styles/normal = SubResource("StyleBoxEmpty_j82q8")
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vpx1c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_1tli5")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3asuj"]
+size = Vector2(67, 81)
 
 [node name="Node2D" type="Node2D" unique_id=443543323]
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=354298029]
+[node name="pax" type="CharacterBody2D" parent="." unique_id=354298029]
+script = ExtResource("1_7omgo")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=47967321]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="pax" unique_id=47967321]
 position = Vector2(0.9999924, -66)
 scale = Vector2(0.10283336, 0.104405314)
 sprite_frames = SubResource("SpriteFrames_yb8bo")
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1669422773]
+[node name="Camera2D" type="Camera2D" parent="pax" unique_id=1669422773]
 offset = Vector2(0, -60)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1443597020]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pax" unique_id=1443597020]
 position = Vector2(1, -95)
 shape = SubResource("CircleShape2D_yb8bo")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1238742001]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="pax" unique_id=1238742001]
 position = Vector2(1, -33)
 shape = SubResource("CapsuleShape2D_xxljj")
 
+[node name="cursor" type="CharacterBody2D" parent="." unique_id=549401703]
+
+[node name="Sprite2D" type="Sprite2D" parent="cursor" unique_id=1919010729]
+
 [node name="LineEdit" type="LineEdit" parent="." unique_id=785601336]
-offset_left = -284.0
-offset_top = -349.0
-offset_right = 286.0
-offset_bottom = -287.0
-theme = SubResource("Theme_pv1x7")
+offset_left = -154.0
+offset_top = -358.0
+offset_right = 155.0
+offset_bottom = -296.0
+theme = SubResource("Theme_qvcbx")
 placeholder_text = "Type your Hand here..."
 keep_editing_on_text_submit = true
 backspace_deletes_composite_character_enabled = true
+script = ExtResource("4_1tli5")
+
+[node name="Sprite2D" type="Sprite2D" parent="LineEdit" unique_id=23207643]
+show_behind_parent = true
+position = Vector2(154, 37)
+scale = Vector2(0.31499997, 0.315)
+texture = ExtResource("2_4vm5p")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=1148597998]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1269870293]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RigidBody2D" unique_id=522741281]
+position = Vector2(413, -68)
+scale = Vector2(0.07066666, 0.07066666)
+sprite_frames = SubResource("SpriteFrames_vpx1c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1995457600]
+position = Vector2(413.5, -68.5)
+rotation = 0.005340011
+shape = SubResource("RectangleShape2D_3asuj")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="RigidBody2D" unique_id=692433216]
+position = Vector2(390, -99)
+rect = Rect2(-10, -10, 66, 81)
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="RigidBody2D" unique_id=259888474]
+simplify_path = true
