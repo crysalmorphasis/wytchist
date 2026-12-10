@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://n5712edgyd7q"
-path="res://.godot/imported/misterpillo.png-96de10d887719858a38ff4ed3d419362.ctex"
+uid="uid://cs5wwkkg63800"
+path="res://.godot/imported/bg.png-23a59c2e9cba2223a50fa3fe41b70b25.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://misterpillo.png"
-dest_files=["res://.godot/imported/misterpillo.png-96de10d887719858a38ff4ed3d419362.ctex"]
+source_file="res://assets/bg.png"
+dest_files=["res://.godot/imported/bg.png-23a59c2e9cba2223a50fa3fe41b70b25.ctex"]
 
 [params]
 

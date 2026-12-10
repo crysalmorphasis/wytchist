@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://batledsdrdgpi"
-path="res://.godot/imported/pax.png-4c0b8f5e29c8525ae073c32dbda36b08.ctex"
+uid="uid://bjqm1jkqhk1pd"
+path="res://.godot/imported/pax_revised.png-0764d1fbba263051b25eafa7b3c79258.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/pax.png"
-dest_files=["res://.godot/imported/pax.png-4c0b8f5e29c8525ae073c32dbda36b08.ctex"]
+source_file="res://assets/pax_revised.png"
+dest_files=["res://.godot/imported/pax_revised.png-0764d1fbba263051b25eafa7b3c79258.ctex"]
 
 [params]
 
