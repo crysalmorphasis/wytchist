@@ -9,6 +9,8 @@
 [ext_resource type="Texture2D" uid="uid://n5712edgyd7q" path="res://assets/misterpillo.png" id="6_1tli5"]
 [ext_resource type="Texture2D" uid="uid://cs5wwkkg63800" path="res://assets/bg.png" id="7_3asuj"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_l6t4y"]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_yb8bo"]
 animations = [{
 "frames": [{
@@ -42,6 +44,8 @@ LineEdit/fonts/font = ExtResource("2_ytgwx")
 LineEdit/styles/focus = SubResource("StyleBoxEmpty_yb8bo")
 LineEdit/styles/normal = SubResource("StyleBoxEmpty_j82q8")
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_0gc8i"]
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_vpx1c"]
 animations = [{
 "frames": [{
@@ -62,10 +66,12 @@ size = Vector2(67, 81)
 position = Vector2(0, -1)
 
 [node name="pax" type="CharacterBody2D" parent="." unique_id=354298029]
+material = SubResource("CanvasItemMaterial_l6t4y")
 position = Vector2(0.24984741, -160)
 script = ExtResource("1_7omgo")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="pax" unique_id=47967321]
+use_parent_material = true
 scale = Vector2(0.19541669, 0.19840391)
 sprite_frames = SubResource("SpriteFrames_yb8bo")
 
@@ -79,6 +85,8 @@ shape = SubResource("CapsuleShape2D_xxljj")
 
 [node name="cursor" type="CharacterBody2D" parent="." unique_id=549401703]
 position = Vector2(0.24984741, -160)
+motion_mode = 1
+safe_margin = 0.001
 script = ExtResource("3_0gc8i")
 
 [node name="Sprite2D" type="Sprite2D" parent="cursor" unique_id=1919010729]
@@ -102,9 +110,11 @@ scale = Vector2(0.5349998, 0.53499997)
 texture = ExtResource("2_4vm5p")
 
 [node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1269870293]
+material = SubResource("CanvasItemMaterial_0gc8i")
 position = Vector2(0.24984741, -160)
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RigidBody2D" unique_id=522741281]
+use_parent_material = true
 position = Vector2(413, -68)
 scale = Vector2(0.07066666, 0.07066666)
 sprite_frames = SubResource("SpriteFrames_vpx1c")
@@ -123,7 +133,6 @@ simplify_path = true
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1622397927]
 layer = -500
-visible = false
 follow_viewport_enabled = true
 
 [node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1877601835]
