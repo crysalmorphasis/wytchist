@@ -1,13 +1,14 @@
 [gd_scene format=3 uid="uid://8xax7eihu8wg"]
 
-[ext_resource type="Script" uid="uid://dkiasl5qahu66" path="res://addons/character_body_2d.gd" id="1_7omgo"]
-[ext_resource type="Texture2D" uid="uid://bjqm1jkqhk1pd" path="res://assets/pax_revised.png" id="2_1tli5"]
-[ext_resource type="Texture2D" uid="uid://c0qygdn8qmcvh" path="res://assets/textbox.png" id="2_4vm5p"]
-[ext_resource type="FontFile" uid="uid://bvyo0thwimen2" path="res://assets/Yuyu-Regular.ttf" id="2_ytgwx"]
-[ext_resource type="Script" uid="uid://co7aif0hkq3lu" path="res://addons/cursor.gd" id="3_0gc8i"]
-[ext_resource type="Script" uid="uid://0vgt4fotu6kj" path="res://addons/line_edit.gd" id="4_1tli5"]
-[ext_resource type="Texture2D" uid="uid://n5712edgyd7q" path="res://assets/misterpillo.png" id="6_1tli5"]
-[ext_resource type="Texture2D" uid="uid://cs5wwkkg63800" path="res://assets/bg.png" id="7_3asuj"]
+[ext_resource type="Script" uid="uid://dkiasl5qahu66" path="res://scripts/pax.gd" id="1_ep23h"]
+[ext_resource type="Texture2D" uid="uid://bjqm1jkqhk1pd" path="res://assets/pax_revised.png" id="2_ljuk6"]
+[ext_resource type="Script" uid="uid://dqp5jdvb4tkbm" path="res://scripts/getactive.gd" id="3_3xv7v"]
+[ext_resource type="Script" uid="uid://co7aif0hkq3lu" path="res://scripts/cursor.gd" id="4_3xv7v"]
+[ext_resource type="FontFile" uid="uid://bvyo0thwimen2" path="res://assets/Yuyu-Regular.ttf" id="5_w083q"]
+[ext_resource type="Script" uid="uid://0vgt4fotu6kj" path="res://scripts/line_edit.gd" id="6_52gij"]
+[ext_resource type="Texture2D" uid="uid://c0qygdn8qmcvh" path="res://assets/textbox.png" id="7_1cb4f"]
+[ext_resource type="Texture2D" uid="uid://n5712edgyd7q" path="res://assets/misterpillo.png" id="8_1np7q"]
+[ext_resource type="Texture2D" uid="uid://cs5wwkkg63800" path="res://assets/bg.png" id="9_1denc"]
 
 [sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_l6t4y"]
 
@@ -15,7 +16,7 @@
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_1tli5")
+"texture": ExtResource("2_ljuk6")
 }],
 "loop": 1,
 "name": &"default",
@@ -40,7 +41,7 @@ LineEdit/colors/font_placeholder_color = Color(0.30248448, 0.14555481, 0.0637109
 LineEdit/colors/font_uneditable_color = Color(0.875, 0.875, 0.875, 0.5)
 LineEdit/colors/selection_color = Color(0.5, 0.5, 0.5, 1)
 LineEdit/font_sizes/font_size = 32
-LineEdit/fonts/font = ExtResource("2_ytgwx")
+LineEdit/fonts/font = ExtResource("5_w083q")
 LineEdit/styles/focus = SubResource("StyleBoxEmpty_yb8bo")
 LineEdit/styles/normal = SubResource("StyleBoxEmpty_j82q8")
 
@@ -50,7 +51,7 @@ LineEdit/styles/normal = SubResource("StyleBoxEmpty_j82q8")
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("6_1tli5")
+"texture": ExtResource("8_1np7q")
 }],
 "loop": 1,
 "name": &"default",
@@ -68,7 +69,7 @@ position = Vector2(0, -1)
 [node name="pax" type="CharacterBody2D" parent="." unique_id=354298029]
 material = SubResource("CanvasItemMaterial_l6t4y")
 position = Vector2(0.24984741, -160)
-script = ExtResource("1_7omgo")
+script = ExtResource("1_ep23h")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="pax" unique_id=47967321]
 use_parent_material = true
@@ -83,11 +84,16 @@ shape = SubResource("CircleShape2D_yb8bo")
 position = Vector2(0.7501526, 61)
 shape = SubResource("CapsuleShape2D_xxljj")
 
+[node name="spelldeck" type="Node" parent="pax" unique_id=46048840]
+script = ExtResource("3_3xv7v")
+
+[node name="Timer" type="Timer" parent="pax/spelldeck" unique_id=1590522879]
+
 [node name="cursor" type="CharacterBody2D" parent="." unique_id=549401703]
 position = Vector2(0.24984741, -160)
 motion_mode = 1
 safe_margin = 0.001
-script = ExtResource("3_0gc8i")
+script = ExtResource("4_3xv7v")
 
 [node name="Sprite2D" type="Sprite2D" parent="cursor" unique_id=1919010729]
 
@@ -101,13 +107,13 @@ theme = SubResource("Theme_qvcbx")
 placeholder_text = "Type your Hand here..."
 keep_editing_on_text_submit = true
 backspace_deletes_composite_character_enabled = true
-script = ExtResource("4_1tli5")
+script = ExtResource("6_52gij")
 
 [node name="Sprite2D" type="Sprite2D" parent="LineEdit" unique_id=23207643]
 show_behind_parent = true
 position = Vector2(242, 54)
 scale = Vector2(0.5349998, 0.53499997)
-texture = ExtResource("2_4vm5p")
+texture = ExtResource("7_1cb4f")
 
 [node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1269870293]
 material = SubResource("CanvasItemMaterial_0gc8i")
@@ -140,5 +146,7 @@ offset_left = -990.0
 offset_top = -540.0
 offset_right = 990.0
 offset_bottom = 540.0
-texture = ExtResource("7_3asuj")
+texture = ExtResource("9_1denc")
 metadata/_edit_use_anchors_ = true
+
+[connection signal="text_submitted" from="LineEdit" to="LineEdit" method="_on_text_submitted"]

@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://b2g5u7p258aw1"]
+
+[ext_resource type="Script" uid="uid://bu418mvnup1r1" path="res://cardsmods/possiblesd.gd" id="1_0w0gf"]
+[ext_resource type="Script" uid="uid://y6ga4mihhtth" path="res://cardsmods/fool.gd" id="2_kashs"]
+[ext_resource type="Script" uid="uid://caxbhw648flyr" path="res://cardsmods/magician.gd" id="3_yp50g"]
+[ext_resource type="Script" uid="uid://caw344icixrw5" path="res://cardsmods/hp.gd" id="4_kashs"]
+[ext_resource type="Script" uid="uid://cow3183s4kheh" path="res://cardsmods/empr.gd" id="5_yp50g"]
+[ext_resource type="Script" uid="uid://bf2331cyjtytx" path="res://cardsmods/stngth.gd" id="6_i7dss"]
+[ext_resource type="Script" uid="uid://dy7ysysy84n3p" path="res://cardsmods/herm.gd" id="7_008uv"]
+[ext_resource type="Script" uid="uid://krwwi6epy4n5" path="res://cardsmods/wof.gd" id="8_yg3g2"]
+[ext_resource type="Script" uid="uid://d36iqmgdxyhck" path="res://cardsmods/jst.gd" id="9_1htvl"]
+
+[node name="Majarcana" type="Node2D" unique_id=188555232]
+script = ExtResource("1_0w0gf")
+
+[node name="fool" type="Node2D" parent="." unique_id=1238657258]
+script = ExtResource("2_kashs")
+
+[node name="magician" type="Node2D" parent="." unique_id=1970928270]
+script = ExtResource("3_yp50g")
+
+[node name="magtimer" type="Timer" parent="magician" unique_id=1682739059]
+
+[node name="hp" type="Node2D" parent="." unique_id=299921968]
+script = ExtResource("4_kashs")
+
+[node name="hptimer" type="Timer" parent="hp" unique_id=1531382235]
+
+[node name="empr" type="Node2D" parent="." unique_id=1969548142]
+script = ExtResource("5_yp50g")
+
+[node name="emprtimer" type="Timer" parent="empr" unique_id=423256215]
+
+[node name="emper" type="Node2D" parent="." unique_id=608443280]
+
+[node name="stngth" type="Node2D" parent="." unique_id=1484104334]
+script = ExtResource("6_i7dss")
+
+[node name="stngth" type="Timer" parent="stngth" unique_id=790679904]
+
+[node name="herm" type="Node2D" parent="." unique_id=11270372]
+script = ExtResource("7_008uv")
+
+[node name="wof" type="Node2D" parent="." unique_id=1590410399]
+script = ExtResource("8_yg3g2")
+
+[node name="jst" type="Node2D" parent="." unique_id=1482124598]
+script = ExtResource("9_1htvl")
+
+[node name="hangm" type="Node2D" parent="." unique_id=1390732054]
+
+[node name="death" type="Node2D" parent="." unique_id=1565212935]
+
+[node name="temp" type="Node2D" parent="." unique_id=1765990128]
+
+[node name="dev" type="Node2D" parent="." unique_id=2092233473]
+
+[node name="tower" type="Node2D" parent="." unique_id=1412559274]
+
+[node name="star" type="Node2D" parent="." unique_id=733843604]
+
+[node name="moon" type="Node2D" parent="." unique_id=515838743]
+
+[node name="sun" type="Node2D" parent="." unique_id=1731051209]
+
+[node name="jdg" type="Node2D" parent="." unique_id=1516969589]
+
+[node name="world" type="Node2D" parent="." unique_id=1088457717]
