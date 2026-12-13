@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://boejx4025yi8r"]
+
+[ext_resource type="Script" uid="uid://dkiasl5qahu66" path="res://scripts/pax.gd" id="1_ep23h"]
+[ext_resource type="Texture2D" uid="uid://bjqm1jkqhk1pd" path="res://assets/pax_revised.png" id="2_ljuk6"]
+[ext_resource type="Script" uid="uid://dqp5jdvb4tkbm" path="res://scripts/getactive.gd" id="3_3xv7v"]
+[ext_resource type="Script" uid="uid://co7aif0hkq3lu" path="res://scripts/cursor.gd" id="4_3xv7v"]
+[ext_resource type="FontFile" uid="uid://bvyo0thwimen2" path="res://assets/Yuyu-Regular.ttf" id="5_w083q"]
+[ext_resource type="Script" uid="uid://0vgt4fotu6kj" path="res://scripts/line_edit.gd" id="6_52gij"]
+[ext_resource type="Texture2D" uid="uid://c0qygdn8qmcvh" path="res://assets/textbox.png" id="7_1cb4f"]
+[ext_resource type="Texture2D" uid="uid://n5712edgyd7q" path="res://assets/misterpillo.png" id="8_1np7q"]
+[ext_resource type="Texture2D" uid="uid://cs5wwkkg63800" path="res://assets/bg.png" id="9_1denc"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_l6t4y"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yb8bo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ljuk6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_yb8bo"]
+radius = 63.1981
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xxljj"]
+radius = 54.0
+height = 114.0
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yb8bo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j82q8"]
+
+[sub_resource type="Theme" id="Theme_qvcbx"]
+LineEdit/colors/caret_color = Color(0.3062014, 0.15756881, 0.05324474, 1)
+LineEdit/colors/font_color = Color(0.37890428, 0.16921812, 0.05290138, 1)
+LineEdit/colors/font_placeholder_color = Color(0.30248448, 0.14555481, 0.063710995, 0.6)
+LineEdit/colors/font_uneditable_color = Color(0.875, 0.875, 0.875, 0.5)
+LineEdit/colors/selection_color = Color(0.5, 0.5, 0.5, 1)
+LineEdit/font_sizes/font_size = 32
+LineEdit/fonts/font = ExtResource("5_w083q")
+LineEdit/styles/focus = SubResource("StyleBoxEmpty_yb8bo")
+LineEdit/styles/normal = SubResource("StyleBoxEmpty_j82q8")
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_0gc8i"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vpx1c"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_1np7q")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3asuj"]
+size = Vector2(67, 81)
+
+[node name="Node2D" type="Node2D" unique_id=443543323]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1669422773]
+position = Vector2(0, -1)
+
+[node name="pax" type="CharacterBody2D" parent="." unique_id=354298029]
+material = SubResource("CanvasItemMaterial_l6t4y")
+position = Vector2(0.24984741, -160)
+script = ExtResource("1_ep23h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="pax" unique_id=47967321]
+use_parent_material = true
+scale = Vector2(0.19541669, 0.19840391)
+sprite_frames = SubResource("SpriteFrames_yb8bo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pax" unique_id=1443597020]
+position = Vector2(0.7501526, -58)
+shape = SubResource("CircleShape2D_yb8bo")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="pax" unique_id=1238742001]
+position = Vector2(0.7501526, 61)
+shape = SubResource("CapsuleShape2D_xxljj")
+
+[node name="spelldeck" type="Node" parent="pax" unique_id=46048840]
+script = ExtResource("3_3xv7v")
+
+[node name="Timer" type="Timer" parent="pax/spelldeck" unique_id=1590522879]
+
+[node name="cursor" type="CharacterBody2D" parent="." unique_id=549401703]
+position = Vector2(0.24984741, -160)
+motion_mode = 1
+safe_margin = 0.001
+script = ExtResource("4_3xv7v")
+
+[node name="Sprite2D" type="Sprite2D" parent="cursor" unique_id=1919010729]
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=785601336]
+z_index = 500
+offset_left = -242.0
+offset_top = -439.0
+offset_right = 244.0
+offset_bottom = -342.0
+theme = SubResource("Theme_qvcbx")
+placeholder_text = "Type your Hand here..."
+keep_editing_on_text_submit = true
+backspace_deletes_composite_character_enabled = true
+script = ExtResource("6_52gij")
+
+[node name="Sprite2D" type="Sprite2D" parent="LineEdit" unique_id=23207643]
+show_behind_parent = true
+position = Vector2(242, 54)
+scale = Vector2(0.5349998, 0.53499997)
+texture = ExtResource("7_1cb4f")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1269870293]
+material = SubResource("CanvasItemMaterial_0gc8i")
+position = Vector2(0.24984741, -160)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="RigidBody2D" unique_id=522741281]
+use_parent_material = true
+position = Vector2(413, -68)
+scale = Vector2(0.07066666, 0.07066666)
+sprite_frames = SubResource("SpriteFrames_vpx1c")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1995457600]
+position = Vector2(413.5, -68.5)
+rotation = 0.005340011
+shape = SubResource("RectangleShape2D_3asuj")
+
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="RigidBody2D" unique_id=692433216]
+position = Vector2(390, -99)
+rect = Rect2(-10, -10, 66, 81)
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="RigidBody2D" unique_id=259888474]
+simplify_path = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1622397927]
+layer = -500
+follow_viewport_enabled = true
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1877601835]
+offset_left = -990.0
+offset_top = -540.0
+offset_right = 990.0
+offset_bottom = 540.0
+texture = ExtResource("9_1denc")
+metadata/_edit_use_anchors_ = true
+
+[connection signal="text_submitted" from="LineEdit" to="LineEdit" method="_on_text_submitted"]

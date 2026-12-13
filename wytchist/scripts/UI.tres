@@ -1,0 +1,40 @@
+[gd_resource type="Theme" format=3 uid="uid://iqti3sxg4q7n"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u18qn"]
+bg_color = Color(0.33002278, 0.21658593, 0.42812502, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_32ypb"]
+bg_color = Color(0.29273513, 0.2293908, 0.434375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gopiv"]
+bg_color = Color(0.47234356, 0.4094867, 0.6, 0.9372549)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rgxxy"]
+bg_color = Color(0.25258934, 0.20290087, 0.35312498, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e1ivc"]
+bg_color = Color(0.25379458, 0.1926093, 0.34375, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nvcvi"]
+bg_color = Color(0.49019608, 0.41960785, 0.6, 0.8980392)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x0ad7"]
+bg_color = Color(0.22745098, 0.18039216, 0.41568628, 0)
+border_width_left = 8
+border_width_top = 16
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.29632702, 0.22679843, 0.41562498, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jrgve"]
+bg_color = Color(0.2779407, 0.20820369, 0.44375002, 1)
+
+[resource]
+AcceptDialog/styles/embedded_border = SubResource("StyleBoxFlat_u18qn")
+AcceptDialog/styles/embedded_unfocused_border = SubResource("StyleBoxFlat_32ypb")
+AcceptDialog/styles/panel = SubResource("StyleBoxFlat_gopiv")
+Button/styles/hover = SubResource("StyleBoxFlat_rgxxy")
+Button/styles/normal = SubResource("StyleBoxFlat_e1ivc")
+PopupMenu/styles/panel = SubResource("StyleBoxFlat_nvcvi")
+Window/styles/embedded_border = SubResource("StyleBoxFlat_x0ad7")
+Window/styles/embedded_unfocused_border = SubResource("StyleBoxFlat_jrgve")

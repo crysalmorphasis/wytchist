@@ -1,0 +1,275 @@
+[gd_scene format=3 uid="uid://8xax7eihu8wg"]
+
+[ext_resource type="Script" uid="uid://dkiasl5qahu66" path="res://scripts/pax.gd" id="1"]
+[ext_resource type="Theme" uid="uid://iqti3sxg4q7n" path="res://scripts/UI.tres" id="2"]
+[ext_resource type="Script" uid="uid://lx22o4aj23vn" path="res://scripts/lvl_up.gd" id="3"]
+[ext_resource type="Texture2D" uid="uid://bjqm1jkqhk1pd" path="res://assets/pax_revised.png" id="4"]
+[ext_resource type="FontFile" uid="uid://bvyo0thwimen2" path="res://assets/Yuyu-Regular.ttf" id="6"]
+[ext_resource type="Script" uid="uid://0vgt4fotu6kj" path="res://scripts/line_edit.gd" id="7"]
+[ext_resource type="Texture2D" uid="uid://c0qygdn8qmcvh" path="res://assets/textbox.png" id="8"]
+[ext_resource type="Texture2D" uid="uid://cs5wwkkg63800" path="res://assets/bg.png" id="9"]
+[ext_resource type="Script" uid="uid://ospii8axoagg" path="res://scripts/timer.gd" id="10"]
+[ext_resource type="PackedScene" uid="uid://c77jii4mrncyt" path="res://scenes/pillo_spawner.tscn" id="11"]
+[ext_resource type="Script" uid="uid://dqkbh1kxin83j" path="res://scripts/emperor.gd" id="12"]
+[ext_resource type="Script" uid="uid://cr07nmtj32l1a" path="res://scripts/empress.gd" id="13"]
+[ext_resource type="Script" uid="uid://wmgoder0h4hd" path="res://scripts/world.gd" id="14"]
+[ext_resource type="Script" uid="uid://d0jcrx25wuhgv" path="res://scripts/magician.gd" id="15"]
+[ext_resource type="Script" uid="uid://bn48g11j5rbc8" path="res://scripts/fool.gd" id="16"]
+[ext_resource type="Script" uid="uid://dblv360y4ntmh" path="res://scripts/high_priestess.gd" id="17"]
+[ext_resource type="Script" uid="uid://dwxxj7meybdsx" path="res://scripts/hierophant.gd" id="18"]
+[ext_resource type="Script" uid="uid://bt84jo2c2e0xl" path="res://scripts/lovers.gd" id="19"]
+[ext_resource type="Script" uid="uid://b1qr7amo0dpk2" path="res://scripts/strength.gd" id="20"]
+[ext_resource type="Script" uid="uid://vquxthdcjp5w" path="res://scripts/hermit.gd" id="21"]
+[ext_resource type="Script" uid="uid://jfrgvrtys600" path="res://scripts/wheel_of_fortune.gd" id="22"]
+[ext_resource type="Script" uid="uid://b1s34kyanq2ak" path="res://scripts/justice.gd" id="23"]
+[ext_resource type="Script" uid="uid://dmuuvcp624cgr" path="res://scripts/hanged_man.gd" id="24"]
+[ext_resource type="Script" uid="uid://bk0dkcx1v1t0i" path="res://scripts/temperance.gd" id="25"]
+[ext_resource type="Script" uid="uid://4r65cjr8sll5" path="res://scripts/devil.gd" id="26"]
+[ext_resource type="Script" uid="uid://21inrodk2wix" path="res://scripts/tower.gd" id="27"]
+[ext_resource type="Script" uid="uid://jo1yae0nwyk" path="res://scripts/star.gd" id="28"]
+[ext_resource type="Script" uid="uid://qf7jeoic2vya" path="res://scripts/moon.gd" id="29"]
+[ext_resource type="Script" uid="uid://dhsq7d0vs17nt" path="res://scripts/sun.gd" id="30"]
+[ext_resource type="Script" uid="uid://cj8xg3ta1tddc" path="res://scripts/judgement.gd" id="31"]
+[ext_resource type="Script" uid="uid://b6keu7u5lr3nl" path="res://scripts/chariot.gd" id="32"]
+[ext_resource type="Script" uid="uid://cq6308o53k7vn" path="res://scripts/death.gd" id="33"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_l6t4y"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yb8bo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_xxljj"]
+radius = 100.0
+height = 296.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_eqnrn"]
+bg_color = Color(0.38437498, 0.010739885, 0, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glwh7"]
+bg_color = Color(0, 0.44705883, 0.23578651, 1)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yb8bo"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_j82q8"]
+
+[sub_resource type="Theme" id="Theme_qvcbx"]
+LineEdit/colors/caret_color = Color(0.3062014, 0.15756881, 0.05324474, 1)
+LineEdit/colors/font_color = Color(0.37890428, 0.16921812, 0.05290138, 1)
+LineEdit/colors/font_placeholder_color = Color(0.30248448, 0.14555481, 0.063710995, 0.6)
+LineEdit/colors/font_uneditable_color = Color(0.875, 0.875, 0.875, 0.5)
+LineEdit/colors/selection_color = Color(0.5, 0.5, 0.5, 1)
+LineEdit/font_sizes/font_size = 32
+LineEdit/fonts/font = ExtResource("6")
+LineEdit/styles/focus = SubResource("StyleBoxEmpty_yb8bo")
+LineEdit/styles/normal = SubResource("StyleBoxEmpty_j82q8")
+
+[sub_resource type="GDScript" id="GDScript_h01uo"]
+script/source = "extends Node
+
+var global_position
+var hp = 2000
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6m1la"]
+size = Vector2(1315, 735)
+
+[node name="Node2D" type="Node2D" unique_id=443543323]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1669422773]
+position = Vector2(0, -1)
+
+[node name="pax" type="CharacterBody2D" parent="." unique_id=354298029]
+material = SubResource("CanvasItemMaterial_l6t4y")
+position = Vector2(0.24984741, -160)
+script = ExtResource("1")
+
+[node name="lvlUp" type="ConfirmationDialog" parent="pax" unique_id=602661045]
+title = " "
+theme = ExtResource("2")
+dialog_text = "Level Up!"
+script = ExtResource("3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="pax" unique_id=47967321]
+use_parent_material = true
+scale = Vector2(0.19541669, 0.19840391)
+sprite_frames = SubResource("SpriteFrames_yb8bo")
+
+[node name="Area2D" type="Area2D" parent="pax" unique_id=476036376]
+collision_mask = 2
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="pax/Area2D" unique_id=1238742001]
+position = Vector2(-0.24984741, 0)
+shape = SubResource("CapsuleShape2D_xxljj")
+
+[node name="PaxHealth" type="ProgressBar" parent="pax" unique_id=649414315]
+offset_left = -960.2499
+offset_top = -349.0
+offset_right = -625.0
+offset_bottom = -322.0
+theme_override_styles/background = SubResource("StyleBoxFlat_eqnrn")
+theme_override_styles/fill = SubResource("StyleBoxFlat_glwh7")
+value = 50.0
+show_percentage = false
+
+[node name="input" type="LineEdit" parent="." unique_id=785601336]
+z_index = 500
+offset_left = -242.0
+offset_top = -439.0
+offset_right = 244.0
+offset_bottom = -342.0
+theme = SubResource("Theme_qvcbx")
+placeholder_text = "Type your Hand here..."
+keep_editing_on_text_submit = true
+backspace_deletes_composite_character_enabled = true
+script = ExtResource("7")
+
+[node name="Sprite2D" type="Sprite2D" parent="input" unique_id=23207643]
+show_behind_parent = true
+position = Vector2(242, 54)
+scale = Vector2(0.5349998, 0.53499997)
+texture = ExtResource("8")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1622397927]
+layer = -500
+follow_viewport_enabled = true
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer" unique_id=1877601835]
+offset_left = -990.0
+offset_top = -540.0
+offset_right = 990.0
+offset_bottom = 540.0
+texture = ExtResource("9")
+metadata/_edit_use_anchors_ = true
+
+[node name="Timer" type="Timer" parent="." unique_id=1840358890]
+autostart = true
+script = ExtResource("10")
+
+[node name="PilloSpawner" parent="Timer" unique_id=367126645 instance=ExtResource("11")]
+position = Vector2(-1381, 74)
+
+[node name="PilloSpawner2" parent="Timer" unique_id=1613272444 instance=ExtResource("11")]
+position = Vector2(-1168, 671)
+
+[node name="PilloSpawner3" parent="Timer" unique_id=1944521624 instance=ExtResource("11")]
+position = Vector2(-95, 698)
+
+[node name="PilloSpawner4" parent="Timer" unique_id=2074016484 instance=ExtResource("11")]
+position = Vector2(1236, 773)
+
+[node name="PilloSpawner5" parent="Timer" unique_id=815646260 instance=ExtResource("11")]
+position = Vector2(1326, -71)
+
+[node name="PilloSpawner6" parent="Timer" unique_id=2042779410 instance=ExtResource("11")]
+position = Vector2(1337, -654)
+
+[node name="PilloSpawner7" parent="Timer" unique_id=856763350 instance=ExtResource("11")]
+position = Vector2(-1132, -626)
+
+[node name="Global" type="Node" parent="." unique_id=1139371307]
+script = SubResource("GDScript_h01uo")
+
+[node name="Spells" type="Node2D" parent="." unique_id=1088135474]
+
+[node name="Emperor" type="Node2D" parent="Spells" unique_id=1312583395 groups=["Spells"]]
+script = ExtResource("12")
+
+[node name="Empress" type="Node2D" parent="Spells" unique_id=2109633508 groups=["Spells"]]
+script = ExtResource("13")
+
+[node name="World" type="Node2D" parent="Spells" unique_id=2048048015 groups=["Spells"]]
+script = ExtResource("14")
+
+[node name="Magician" type="Node2D" parent="Spells" unique_id=1121767250 groups=["ActiveSpells", "Spells"]]
+script = ExtResource("15")
+
+[node name="Fool" type="Node2D" parent="Spells" unique_id=1068419587 groups=["Spells"]]
+script = ExtResource("16")
+
+[node name="Area2D" type="Area2D" parent="Spells/Fool" unique_id=119764485]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spells/Fool/Area2D" unique_id=511608288]
+position = Vector2(1, -164)
+shape = SubResource("RectangleShape2D_6m1la")
+
+[node name="HighPriestess" type="Node2D" parent="Spells" unique_id=1531806261 groups=["Spells"]]
+script = ExtResource("17")
+
+[node name="Hierophant" type="Node2D" parent="Spells" unique_id=1397230122 groups=["Spells"]]
+script = ExtResource("18")
+
+[node name="Lovers" type="Node2D" parent="Spells" unique_id=1871081106 groups=["Spells"]]
+script = ExtResource("19")
+
+[node name="Strength" type="Node2D" parent="Spells" unique_id=80863165 groups=["Spells"]]
+script = ExtResource("20")
+
+[node name="Hermit" type="Node2D" parent="Spells" unique_id=978644578 groups=["Spells"]]
+script = ExtResource("21")
+
+[node name="WheelOfFortune" type="Node2D" parent="Spells" unique_id=1662126232 groups=["Spells"]]
+script = ExtResource("22")
+
+[node name="Justice" type="Node2D" parent="Spells" unique_id=769341310 groups=["Spells"]]
+script = ExtResource("23")
+
+[node name="HangedMan" type="Node2D" parent="Spells" unique_id=202001577 groups=["Spells"]]
+script = ExtResource("24")
+
+[node name="Temperance" type="Node2D" parent="Spells" unique_id=437809904 groups=["Spells"]]
+script = ExtResource("25")
+
+[node name="Devil" type="Node2D" parent="Spells" unique_id=936989153 groups=["Spells"]]
+script = ExtResource("26")
+
+[node name="Tower" type="Node2D" parent="Spells" unique_id=174604839 groups=["Spells"]]
+script = ExtResource("27")
+
+[node name="Star" type="Node2D" parent="Spells" unique_id=178673288 groups=["Spells"]]
+script = ExtResource("28")
+
+[node name="Moon" type="Node2D" parent="Spells" unique_id=926291816 groups=["Spells"]]
+script = ExtResource("29")
+
+[node name="Sun" type="Node2D" parent="Spells" unique_id=216851689 groups=["Spells"]]
+script = ExtResource("30")
+
+[node name="Judgement" type="Node2D" parent="Spells" unique_id=1596906907 groups=["Spells"]]
+script = ExtResource("31")
+
+[node name="Chariot" type="Node2D" parent="Spells" unique_id=1069364810 groups=["Spells"]]
+script = ExtResource("32")
+
+[node name="Area2D" type="Area2D" parent="Spells/Chariot" unique_id=1329948360]
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Spells/Chariot/Area2D" unique_id=800791546]
+position = Vector2(1, -164)
+shape = SubResource("RectangleShape2D_6m1la")
+
+[node name="Death" type="Node2D" parent="Spells" unique_id=168993981 groups=["Spells"]]
+script = ExtResource("33")
+
+[connection signal="text_submitted" from="input" to="input" method="_on_text_submitted"]
+[connection signal="timeout" from="Timer" to="Timer" method="_on_timeout"]

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c77jii4mrncyt"]
+
+[ext_resource type="Script" uid="uid://bcbnpoxyqnioy" path="res://scripts/pillo_spawner.gd" id="1"]
+
+[node name="PilloSpawner" type="Node2D" unique_id=367126645]
+script = ExtResource("1")

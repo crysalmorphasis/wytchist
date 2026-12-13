@@ -1,0 +1,133 @@
+[gd_scene format=3 uid="uid://dxlp20072ijn7"]
+
+[ext_resource type="Texture2D" uid="uid://duwqo2lh0r7dt" path="res://assets/mr_pillo_bite/pillow bite anim0001.png" id="1_2s84q"]
+[ext_resource type="Texture2D" uid="uid://vbh1vgd26fqu" path="res://assets/mr_pillo_bite/pillow bite anim0002.png" id="2_rygu5"]
+[ext_resource type="Script" uid="uid://i4811s6ie7h0" path="res://scripts/pillo_sprite.gd" id="2_ucekt"]
+[ext_resource type="Texture2D" uid="uid://btwwopmcjgarh" path="res://assets/mr_pillo_bite/pillow bite anim0003.png" id="3_wcoje"]
+[ext_resource type="Texture2D" uid="uid://buyksothy1hjv" path="res://assets/mr_pillo_bite/pillow bite anim0004.png" id="4_4baw3"]
+[ext_resource type="Texture2D" uid="uid://4niosu5dp1wx" path="res://assets/mr_pillo_bite/pillow bite anim0005.png" id="5_l01hc"]
+[ext_resource type="Texture2D" uid="uid://cx7jn3bx4x4xd" path="res://assets/mr_pillo_bite/pillow bite anim0006.png" id="6_tjlr3"]
+[ext_resource type="Texture2D" uid="uid://bvxnyraq2ny8g" path="res://assets/mr_pillo_bite/pillow bite anim0007.png" id="7_ilxyw"]
+[ext_resource type="Texture2D" uid="uid://g1adfqnrd7p1" path="res://assets/mr_pillo_bite/pillow bite anim0008.png" id="8_thhj3"]
+[ext_resource type="Texture2D" uid="uid://dk601yl7uprfp" path="res://assets/mr_pillo_bite/pillow bite anim0009.png" id="9_o620k"]
+[ext_resource type="Texture2D" uid="uid://q00bgoal3s" path="res://assets/mr_pillo_bite/pillow bite anim0010.png" id="10_d6x0p"]
+[ext_resource type="Texture2D" uid="uid://cu658vqgguywr" path="res://assets/mr_pillo_bite/pillow bite anim0011.png" id="11_jhq1b"]
+[ext_resource type="Texture2D" uid="uid://yq3634g22q3l" path="res://assets/mr_pillo_bite/pillow bite anim0012.png" id="12_11wlc"]
+[ext_resource type="Texture2D" uid="uid://rauti7rgtxk3" path="res://assets/mr_pillo_bite/pillow bite anim0013.png" id="13_om4vq"]
+[ext_resource type="Texture2D" uid="uid://218hkbyqk2ip" path="res://assets/mr_pillo_bite/pillow bite anim0014.png" id="14_aqm1v"]
+[ext_resource type="Texture2D" uid="uid://tqxnkfnn7dne" path="res://assets/mr_pillo_bite/pillow bite anim0015.png" id="15_qwyyr"]
+[ext_resource type="Texture2D" uid="uid://cpeukhmha5rr8" path="res://assets/mr_pillo_bite/pillow bite anim0016.png" id="16_juhuk"]
+[ext_resource type="Texture2D" uid="uid://cjjuni4m664wr" path="res://assets/mr_pillo_bite/pillow bite anim0017.png" id="17_n3w1x"]
+[ext_resource type="Texture2D" uid="uid://bu2nhpe1wiqcl" path="res://assets/mr_pillo_bite/pillow bite anim0018.png" id="18_2u7t0"]
+[ext_resource type="Texture2D" uid="uid://bm4fcngv1xre0" path="res://assets/mr_pillo_bite/pillow bite anim0019.png" id="19_u57u1"]
+[ext_resource type="Texture2D" uid="uid://dhv6v7hc4evvf" path="res://assets/mr_pillo_bite/pillow bite anim0020.png" id="20_ukilx"]
+[ext_resource type="Texture2D" uid="uid://cyaeetuyswprc" path="res://assets/mr_pillo_bite/pillow bite anim0021.png" id="21_6t5mp"]
+[ext_resource type="Texture2D" uid="uid://b7mch2rnus57a" path="res://assets/mr_pillo_bite/pillow bite anim0022.png" id="22_tnnjq"]
+[ext_resource type="Texture2D" uid="uid://dul0xhsi72kyq" path="res://assets/mr_pillo_bite/pillow bite anim0023.png" id="23_xee2n"]
+[ext_resource type="Texture2D" uid="uid://bx1hgjmsn2yel" path="res://assets/mr_pillo_bite/pillow bite anim0024.png" id="24_u5kxj"]
+[ext_resource type="Texture2D" uid="uid://q0lo8624iqfb" path="res://assets/mr_pillo_bite/pillow bite anim0025.png" id="25_vxjwb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0h2f1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2s84q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_rygu5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_wcoje")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4baw3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_l01hc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_tjlr3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ilxyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_thhj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_o620k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_d6x0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_jhq1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_11wlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_om4vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_aqm1v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qwyyr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_juhuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_n3w1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2u7t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_u57u1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ukilx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_6t5mp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_tnnjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xee2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_u5kxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_vxjwb")
+}],
+"loop": 1,
+"name": &"bite",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_422r5"]
+size = Vector2(1295.0005, 1260.0004)
+
+[node name="MrPillo" type="Node2D" unique_id=461655932]
+
+[node name="pillo_sprite" type="AnimatedSprite2D" parent="." unique_id=1887461324]
+scale = Vector2(0.1, 0.1)
+sprite_frames = SubResource("SpriteFrames_0h2f1")
+animation = &"bite"
+script = ExtResource("2_ucekt")
+
+[node name="Area2D" type="Area2D" parent="pillo_sprite" unique_id=1813230422]
+collision_layer = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pillo_sprite/Area2D" unique_id=1002545163]
+position = Vector2(27.499952, 29.999926)
+scale = Vector2(0.99999946, 0.99999946)
+shape = SubResource("RectangleShape2D_422r5")
+
+[connection signal="animation_looped" from="pillo_sprite" to="pillo_sprite" method="_on_animation_looped"]
+[connection signal="area_entered" from="pillo_sprite/Area2D" to="pillo_sprite" method="_on_area_2d_area_entered"]
